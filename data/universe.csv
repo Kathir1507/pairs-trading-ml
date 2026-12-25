@@ -1,0 +1,201 @@
+symbol,yahoo,sector
+AAL,AAL,Industrials
+AAPL,AAPL,Information Technology
+ABBV,ABBV,Health Care
+ABC,COR,Health Care
+ABT,ABT,Health Care
+ACN,ACN,Information Technology
+ADBE,ADBE,Information Technology
+ADP,ADP,Information Technology
+AEP,AEP,Utilities
+AET,AET,Health Care
+AGN,AGN,Health Care
+AIG,AIG,Financials
+ALL,ALL,Financials
+ALXN,ALXN,Health Care
+AMAT,AMAT,Information Technology
+AMGN,AMGN,Health Care
+AMT,AMT,Real Estate
+AMZN,AMZN,Consumer Discretionary
+ANTM,ELV,Health Care
+APA,APA,Energy
+APC,APC,Energy
+ARNC,HWM,Industrials
+ATVI,ATVI,Information Technology
+AVGO,AVGO,Information Technology
+AXP,AXP,Financials
+AZO,AZO,Consumer Discretionary
+BA,BA,Industrials
+BAC,BAC,Financials
+BAX,BAX,Health Care
+BBT,TFC,Financials
+BBY,BBY,Consumer Discretionary
+BIIB,BIIB,Health Care
+BK,BK,Financials
+BLK,BLK,Financials
+BMY,BMY,Health Care
+BRK.B,BRK-B,Financials
+BSX,BSX,Health Care
+C,C,Financials
+CAH,CAH,Health Care
+CAT,CAT,Industrials
+CB,CB,Financials
+CBS,PSKY,Consumer Discretionary
+CCI,CCI,Real Estate
+CCL,CCL,Consumer Discretionary
+CELG,CELG,Health Care
+CF,CF,Materials
+CHK,CHK,Energy
+CHTR,CHTR,Consumer Discretionary
+CI,CI,Health Care
+CL,CL,Consumer Staples
+CMCSA,CMCSA,Consumer Discretionary
+CMG,CMG,Consumer Discretionary
+CMI,CMI,Industrials
+COF,COF,Financials
+COG,CTRA,Energy
+COP,COP,Energy
+COST,COST,Consumer Staples
+CRM,CRM,Information Technology
+CSCO,CSCO,Information Technology
+CSX,CSX,Industrials
+CTL,LUMN,Telecommunications Services
+CTSH,CTSH,Information Technology
+CVS,CVS,Consumer Staples
+CVX,CVX,Energy
+CXO,CXO,Energy
+D,D,Utilities
+DAL,DAL,Industrials
+DE,DE,Industrials
+DFS,DFS,Financials
+DG,DG,Consumer Discretionary
+DIS,DIS,Consumer Discretionary
+DLTR,DLTR,Consumer Discretionary
+DUK,DUK,Utilities
+DVN,DVN,Energy
+EA,EA,Information Technology
+EBAY,EBAY,Information Technology
+EMR,EMR,Industrials
+EOG,EOG,Energy
+EQIX,EQIX,Real Estate
+ESRX,ESRX,Health Care
+ETN,ETN,Industrials
+EXC,EXC,Utilities
+EXPE,EXPE,Consumer Discretionary
+F,F,Consumer Discretionary
+FB,META,Information Technology
+FCX,FCX,Materials
+FDX,FDX,Industrials
+GD,GD,Industrials
+GE,GE,Industrials
+GILD,GILD,Health Care
+GIS,GIS,Consumer Staples
+GLW,GLW,Information Technology
+GM,GM,Consumer Discretionary
+GOOGL,GOOGL,Information Technology
+GS,GS,Financials
+HAL,HAL,Energy
+HCA,HCA,Health Care
+HD,HD,Consumer Discretionary
+HES,HES,Energy
+HON,HON,Industrials
+HUM,HUM,Health Care
+IBM,IBM,Information Technology
+ICE,ICE,Financials
+ILMN,ILMN,Health Care
+INTC,INTC,Information Technology
+ISRG,ISRG,Health Care
+ITW,ITW,Industrials
+JNJ,JNJ,Health Care
+JPM,JPM,Financials
+KEY,KEY,Financials
+KMB,KMB,Consumer Staples
+KMI,KMI,Energy
+KO,KO,Consumer Staples
+KORS,CPRI,Consumer Discretionary
+KR,KR,Consumer Staples
+LLY,LLY,Health Care
+LMT,LMT,Industrials
+LOW,LOW,Consumer Discretionary
+LRCX,LRCX,Information Technology
+LUV,LUV,Industrials
+LYB,LYB,Materials
+M,M,Consumer Discretionary
+MA,MA,Information Technology
+MAR,MAR,Consumer Discretionary
+MCD,MCD,Consumer Discretionary
+MCK,MCK,Health Care
+MDLZ,MDLZ,Consumer Staples
+MDT,MDT,Health Care
+MET,MET,Financials
+MMM,MMM,Industrials
+MO,MO,Consumer Staples
+MON,MON,Materials
+MPC,MPC,Energy
+MRK,MRK,Health Care
+MRO,MRO,Energy
+MS,MS,Financials
+MSFT,MSFT,Information Technology
+MU,MU,Information Technology
+MYL,VTRS,Health Care
+NEE,NEE,Utilities
+NEM,NEM,Materials
+NFLX,NFLX,Information Technology
+NKE,NKE,Consumer Discretionary
+NOC,NOC,Industrials
+NOV,NOV,Energy
+NSC,NSC,Industrials
+NVDA,NVDA,Information Technology
+ORCL,ORCL,Information Technology
+OXY,OXY,Energy
+PCLN,BKNG,Consumer Discretionary
+PEP,PEP,Consumer Staples
+PFE,PFE,Health Care
+PG,PG,Consumer Staples
+PM,PM,Consumer Staples
+PNC,PNC,Financials
+PRU,PRU,Financials
+PSX,PSX,Energy
+PX,PX,Materials
+PXD,PXD,Energy
+QCOM,QCOM,Information Technology
+REGN,REGN,Health Care
+RF,RF,Financials
+RTN,RTN,Industrials
+SBUX,SBUX,Consumer Discretionary
+SCHW,SCHW,Financials
+SHW,SHW,Materials
+SLB,SLB,Energy
+SO,SO,Utilities
+SPG,SPG,Real Estate
+STT,STT,Financials
+STX,STX,Information Technology
+STZ,STZ,Consumer Staples
+SWKS,SWKS,Information Technology
+T,T,Telecommunications Services
+TGT,TGT,Consumer Discretionary
+TJX,TJX,Consumer Discretionary
+TMO,TMO,Health Care
+TRV,TRV,Financials
+TSN,TSN,Consumer Staples
+TWX,TWX,Consumer Discretionary
+TXN,TXN,Information Technology
+UAL,UAL,Industrials
+UNH,UNH,Health Care
+UNP,UNP,Industrials
+UPS,UPS,Industrials
+USB,USB,Financials
+UTX,RTX,Industrials
+V,V,Information Technology
+VIAB,VIAB,Consumer Discretionary
+VLO,VLO,Energy
+VRTX,VRTX,Health Care
+VZ,VZ,Telecommunications Services
+WBA,WBA,Consumer Staples
+WDC,WDC,Information Technology
+WFC,WFC,Financials
+WMB,WMB,Energy
+WMT,WMT,Consumer Staples
+WYNN,WYNN,Consumer Discretionary
+XOM,XOM,Energy
+YUM,YUM,Consumer Discretionary
