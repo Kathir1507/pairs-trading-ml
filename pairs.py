@@ -3,9 +3,15 @@
 Each window uses 252 days to choose pairs and the next 126 to trade them. Signals use the close
 of day t and trade at the close of day t+1.
 """
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from scipy import stats
+from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 FORMATION, TRADING = 252, 126
 TEST_START, TEST_END = "2021-01-01", "2025-12-31"
@@ -15,6 +21,14 @@ ENTRY_Z, CMPI_ENTRY = 2.0, 0.6
 LAST_ENTRY = 10               # no new trades in the last 10 days of a window
 COST = 0.0005                 # per dollar traded, each side
 BORROW = 0.005 / 252          # per dollar short, per day
+
+
+DATA = Path(__file__).resolve().parent / "data"
+
+
+def load():
+    prices = pd.read_csv(DATA / "prices.csv.gz", index_col="date", parse_dates=True).loc[:TEST_END]
+    return prices, pd.read_csv(DATA / "universe.csv").set_index("symbol")["sector"].to_dict()
 
 
 # ---------------------------------------------------------------- cointegration
@@ -205,7 +219,7 @@ def run_window(prices, sectors, start, market):
                 day = start + t
                 trades.append({
                     "rule": rule, "y": y, "x": x, "window": start, "signal": day, "exit": start + end + 1, "side": side,
-                    "net": pnl.sum(), "pnl": pnl, "family": family, "rank": rank, "sector": p["sector"],
+                    "net": pnl.sum(), "pnl": pnl, "converged": end < len(z) - 2, "family": family, "rank": rank, "sector": p["sector"],
                     # Features: everything below is known at the close of the signal day.
                     "z": -side * z[t], "z_change_5d": -side * (z[t] - z[max(t - 5, 0)]), "adf_t": p["adf_t"], "half_life": p["half_life"],
                     "beta": beta, "tau": tau, "tail": lower_tail(family, par), "mispricing": side * (m_x[t] - m_y[t]) / 2,
@@ -230,6 +244,14 @@ def all_trades(prices, sectors):
 
 
 # ---------------------------------------------------------------- machine learning filter
+def boosted_trees():
+    return HistGradientBoostingClassifier(max_iter=150, learning_rate=0.05, max_leaf_nodes=8, min_samples_leaf=40, l2_regularization=5, random_state=0)
+
+
+def logistic():
+    return make_pipeline(StandardScaler(), LogisticRegression(alpha=10))
+
+
 def walk_forward(trades, make_model, min_trades=300):
     """Score each window's trades with a model trained only on trades that closed before it began.
     `keep` marks trades scoring above the median score of the training trades."""

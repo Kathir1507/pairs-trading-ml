@@ -1,5 +1,5 @@
-pandas
-scipy
-scikit-learn
+pandas>=3.0
+scipy>=1.15
+scikit-learn>=1.10
 matplotlib
 jupyter
